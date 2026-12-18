@@ -1,0 +1,212 @@
+[
+  {
+    "split": "dev",
+    "question": "¿Cuántos libros puedo llevarme en préstamo?",
+    "expected": "prestamo",
+    "lexical": "prestamo",
+    "qwen3": "prestamo"
+  },
+  {
+    "split": "dev",
+    "question": "¿Cómo puedo renovar un libro?",
+    "expected": "renovacion",
+    "lexical": "renovacion",
+    "qwen3": "renovacion"
+  },
+  {
+    "split": "dev",
+    "question": "¿Dónde devuelvo libros tras el cierre?",
+    "expected": "devolucion",
+    "lexical": "devolucion",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Puedo reservar una sala de estudio?",
+    "expected": "salas",
+    "lexical": "salas",
+    "qwen3": "salas"
+  },
+  {
+    "split": "dev",
+    "question": "¿Me puedo llevar un portátil a casa?",
+    "expected": "portatiles",
+    "lexical": "portatiles",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Cuánto cuesta imprimir en color?",
+    "expected": "impresion",
+    "lexical": "impresion",
+    "qwen3": "impresion"
+  },
+  {
+    "split": "dev",
+    "question": "¿Qué red wifi uso?",
+    "expected": "wifi",
+    "lexical": "wifi",
+    "qwen3": "wifi"
+  },
+  {
+    "split": "dev",
+    "question": "¿A qué hora abre los sábados?",
+    "expected": "horario",
+    "lexical": "horario",
+    "qwen3": "horario"
+  },
+  {
+    "split": "dev",
+    "question": "He perdido el carné, ¿cómo pido otro?",
+    "expected": "carnet",
+    "lexical": "carnet",
+    "qwen3": "carnet"
+  },
+  {
+    "split": "dev",
+    "question": "¿Las taquillas tienen candado?",
+    "expected": "taquillas",
+    "lexical": "taquillas",
+    "qwen3": "taquillas"
+  },
+  {
+    "split": "dev",
+    "question": "¿Admitís visitantes externos durante exámenes?",
+    "expected": "acceso",
+    "lexical": "acceso",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿En qué planta está el escáner?",
+    "expected": "escaner",
+    "lexical": "escaner",
+    "qwen3": "escaner"
+  },
+  {
+    "split": "dev",
+    "question": "¿Hay cafetería?",
+    "expected": null,
+    "lexical": null,
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Cuánto cuesta el menú del día?",
+    "expected": null,
+    "lexical": "impresion",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Qué autobús llega a la biblioteca?",
+    "expected": null,
+    "lexical": "horario",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Hay becas de matrícula?",
+    "expected": null,
+    "lexical": null,
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Cuál es el teléfono de recepción?",
+    "expected": null,
+    "lexical": "carnet",
+    "qwen3": null
+  },
+  {
+    "split": "dev",
+    "question": "¿Qué marca de portátiles hay?",
+    "expected": null,
+    "lexical": "portatiles",
+    "qwen3": null
+  },
+  {
+    "split": "test",
+    "question": "¿Cuántos minutos puedo usar una sala?",
+    "expected": "salas",
+    "lexical": "salas",
+    "qwen3": "salas"
+  },
+  {
+    "split": "test",
+    "question": "¿Está abierta la biblioteca los domingos?",
+    "expected": "horario",
+    "lexical": "horario",
+    "qwen3": null
+  },
+  {
+    "split": "test",
+    "question": "¿Qué necesito para el duplicado de mi carné?",
+    "expected": "carnet",
+    "lexical": "carnet",
+    "qwen3": "carnet"
+  },
+  {
+    "split": "test",
+    "question": "¿Cuánto tiempo me prestan el portátil?",
+    "expected": "portatiles",
+    "lexical": "portatiles",
+    "qwen3": "portatiles"
+  },
+  {
+    "split": "test",
+    "question": "¿Cuántas renovaciones se permiten por libro?",
+    "expected": "renovacion",
+    "lexical": "renovacion",
+    "qwen3": "renovacion"
+  },
+  {
+    "split": "test",
+    "question": "¿Puedo guardar un PDF en USB?",
+    "expected": "escaner",
+    "lexical": "escaner",
+    "qwen3": "escaner"
+  },
+  {
+    "split": "test",
+    "question": "¿Cuánto vale una página en blanco y negro?",
+    "expected": "impresion",
+    "lexical": "impresion",
+    "qwen3": "impresion"
+  },
+  {
+    "split": "test",
+    "question": "¿Debo traer candado para la taquilla?",
+    "expected": "taquillas",
+    "lexical": "taquillas",
+    "qwen3": "taquillas"
+  },
+  {
+    "split": "test",
+    "question": "¿Cuál es la velocidad del wifi?",
+    "expected": null,
+    "lexical": "wifi",
+    "qwen3": null
+  },
+  {
+    "split": "test",
+    "question": "¿Cuántas sillas hay en las salas de estudio?",
+    "expected": null,
+    "lexical": "salas",
+    "qwen3": null
+  },
+  {
+    "split": "test",
+    "question": "¿Se pueden donar libros?",
+    "expected": null,
+    "lexical": null,
+    "qwen3": null
+  },
+  {
+    "split": "test",
+    "question": "¿Qué días son festivos?",
+    "expected": null,
+    "lexical": null,
+    "qwen3": null
+  }
+]

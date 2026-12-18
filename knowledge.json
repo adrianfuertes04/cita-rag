@@ -1,0 +1,14 @@
+{
+  "prestamo": "El préstamo de libros dura 21 días y admite hasta 5 ejemplares por persona.",
+  "renovacion": "Puedes renovar un libro una sola vez desde Mi cuenta si nadie lo ha reservado.",
+  "devolucion": "Fuera del horario de apertura, devuelve los libros en el buzón exterior de la entrada norte.",
+  "salas": "Las salas de estudio se reservan en la web hasta 7 días antes. Cada sesión dura 90 minutos.",
+  "portatiles": "Los portátiles se prestan durante 4 horas y deben permanecer dentro de la biblioteca.",
+  "impresion": "Cada página impresa en blanco y negro cuesta 5 céntimos. La impresión en color cuesta 20 céntimos por página.",
+  "wifi": "Para conectar al wifi selecciona RedCampus e introduce tu correo universitario.",
+  "horario": "La biblioteca abre de lunes a viernes de 8 a 21 h y los sábados de 9 a 14 h. Los domingos cierra.",
+  "carnet": "Si pierdes el carné, solicita un duplicado en recepción con tu documento de identidad.",
+  "taquillas": "Las taquillas deben vaciarse cada día antes del cierre. Trae tu propio candado.",
+  "acceso": "Los visitantes externos pueden entrar con cita previa, salvo en época de exámenes.",
+  "escaner": "El escáner de la segunda planta permite guardar documentos PDF en una memoria USB sin coste."
+}
