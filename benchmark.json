@@ -1,0 +1,402 @@
+[
+  {
+    "question": "¿Cuántos minutos puedo usar una sala?",
+    "language": "es",
+    "gold": "salas",
+    "lexical": [
+      "salas",
+      "escaner",
+      "renovacion"
+    ],
+    "semantic": [
+      "salas",
+      "portatiles",
+      "prestamo"
+    ],
+    "hybrid": [
+      "salas",
+      "renovacion",
+      "horario"
+    ]
+  },
+  {
+    "question": "¿Está abierta la biblioteca los domingos?",
+    "language": "es",
+    "gold": "horario",
+    "lexical": [
+      "horario",
+      "portatiles",
+      "impresion"
+    ],
+    "semantic": [
+      "horario",
+      "devolucion",
+      "portatiles"
+    ],
+    "hybrid": [
+      "horario",
+      "portatiles",
+      "devolucion"
+    ]
+  },
+  {
+    "question": "¿Qué necesito para el duplicado de mi carné?",
+    "language": "es",
+    "gold": "carnet",
+    "lexical": [
+      "carnet",
+      "wifi",
+      "salas"
+    ],
+    "semantic": [
+      "carnet",
+      "renovacion",
+      "taquillas"
+    ],
+    "hybrid": [
+      "carnet",
+      "renovacion",
+      "wifi"
+    ]
+  },
+  {
+    "question": "¿Cuánto tiempo me prestan el portátil?",
+    "language": "es",
+    "gold": "portatiles",
+    "lexical": [
+      "portatiles",
+      "prestamo",
+      "impresion"
+    ],
+    "semantic": [
+      "portatiles",
+      "salas",
+      "prestamo"
+    ],
+    "hybrid": [
+      "portatiles",
+      "prestamo",
+      "impresion"
+    ]
+  },
+  {
+    "question": "¿Cuántas renovaciones se permiten por libro?",
+    "language": "es",
+    "gold": "renovacion",
+    "lexical": [
+      "renovacion",
+      "prestamo",
+      "escaner"
+    ],
+    "semantic": [
+      "prestamo",
+      "renovacion",
+      "impresion"
+    ],
+    "hybrid": [
+      "prestamo",
+      "renovacion",
+      "portatiles"
+    ]
+  },
+  {
+    "question": "¿Puedo guardar un PDF en USB?",
+    "language": "es",
+    "gold": "escaner",
+    "lexical": [
+      "escaner",
+      "renovacion",
+      "acceso"
+    ],
+    "semantic": [
+      "escaner",
+      "renovacion",
+      "portatiles"
+    ],
+    "hybrid": [
+      "escaner",
+      "renovacion",
+      "devolucion"
+    ]
+  },
+  {
+    "question": "¿Cuánto vale una página en blanco y negro?",
+    "language": "es",
+    "gold": "impresion",
+    "lexical": [
+      "impresion",
+      "escaner",
+      "renovacion"
+    ],
+    "semantic": [
+      "impresion",
+      "prestamo",
+      "renovacion"
+    ],
+    "hybrid": [
+      "impresion",
+      "escaner",
+      "renovacion"
+    ]
+  },
+  {
+    "question": "¿Debo traer candado para la taquilla?",
+    "language": "es",
+    "gold": "taquillas",
+    "lexical": [
+      "taquillas",
+      "wifi",
+      "carnet"
+    ],
+    "semantic": [
+      "taquillas",
+      "carnet",
+      "renovacion"
+    ],
+    "hybrid": [
+      "taquillas",
+      "carnet",
+      "wifi"
+    ]
+  },
+  {
+    "question": "Can I use a computer outside the building?",
+    "language": "en",
+    "gold": "portatiles",
+    "lexical": [
+      "horario",
+      "taquillas",
+      "escaner"
+    ],
+    "semantic": [
+      "escaner",
+      "wifi",
+      "devolucion"
+    ],
+    "hybrid": [
+      "escaner",
+      "devolucion",
+      "horario"
+    ]
+  },
+  {
+    "question": "Where can I return a book after hours?",
+    "language": "en",
+    "gold": "devolucion",
+    "lexical": [
+      "horario",
+      "taquillas",
+      "devolucion"
+    ],
+    "semantic": [
+      "devolucion",
+      "renovacion",
+      "horario"
+    ],
+    "hybrid": [
+      "devolucion",
+      "horario",
+      "portatiles"
+    ]
+  },
+  {
+    "question": "Do lockers come with a lock?",
+    "language": "en",
+    "gold": "taquillas",
+    "lexical": [
+      "horario",
+      "wifi",
+      "carnet"
+    ],
+    "semantic": [
+      "wifi",
+      "taquillas",
+      "renovacion"
+    ],
+    "hybrid": [
+      "wifi",
+      "carnet",
+      "horario"
+    ]
+  },
+  {
+    "question": "How many weeks can I borrow a novel?",
+    "language": "en",
+    "gold": "prestamo",
+    "lexical": [
+      "horario",
+      "taquillas",
+      "portatiles"
+    ],
+    "semantic": [
+      "prestamo",
+      "renovacion",
+      "salas"
+    ],
+    "hybrid": [
+      "horario",
+      "salas",
+      "renovacion"
+    ]
+  },
+  {
+    "question": "Can I get a replacement for my lost card?",
+    "language": "en",
+    "gold": "carnet",
+    "lexical": [
+      "horario",
+      "carnet",
+      "escaner"
+    ],
+    "semantic": [
+      "carnet",
+      "renovacion",
+      "wifi"
+    ],
+    "hybrid": [
+      "carnet",
+      "escaner",
+      "taquillas"
+    ]
+  },
+  {
+    "question": "How do I get online?",
+    "language": "en",
+    "gold": "wifi",
+    "lexical": [
+      "carnet",
+      "portatiles",
+      "devolucion"
+    ],
+    "semantic": [
+      "wifi",
+      "carnet",
+      "salas"
+    ],
+    "hybrid": [
+      "carnet",
+      "devolucion",
+      "portatiles"
+    ]
+  },
+  {
+    "question": "When is the library open on weekends?",
+    "language": "en",
+    "gold": "horario",
+    "lexical": [
+      "devolucion",
+      "prestamo",
+      "renovacion"
+    ],
+    "semantic": [
+      "horario",
+      "devolucion",
+      "prestamo"
+    ],
+    "hybrid": [
+      "devolucion",
+      "prestamo",
+      "salas"
+    ]
+  },
+  {
+    "question": "Do I need an appointment as a visitor?",
+    "language": "en",
+    "gold": "acceso",
+    "lexical": [
+      "acceso",
+      "horario",
+      "carnet"
+    ],
+    "semantic": [
+      "acceso",
+      "wifi",
+      "renovacion"
+    ],
+    "hybrid": [
+      "acceso",
+      "carnet",
+      "wifi"
+    ]
+  },
+  {
+    "question": "Can I extend my loan?",
+    "language": "en",
+    "gold": "renovacion",
+    "lexical": [
+      "acceso",
+      "devolucion",
+      "taquillas"
+    ],
+    "semantic": [
+      "renovacion",
+      "carnet",
+      "wifi"
+    ],
+    "hybrid": [
+      "acceso",
+      "renovacion",
+      "carnet"
+    ]
+  },
+  {
+    "question": "Is it free to scan a document?",
+    "language": "en",
+    "gold": "escaner",
+    "lexical": [
+      "escaner",
+      "carnet",
+      "horario"
+    ],
+    "semantic": [
+      "escaner",
+      "renovacion",
+      "carnet"
+    ],
+    "hybrid": [
+      "escaner",
+      "carnet",
+      "renovacion"
+    ]
+  },
+  {
+    "question": "How long may I book a study room for?",
+    "language": "en",
+    "gold": "salas",
+    "lexical": [
+      "horario",
+      "salas",
+      "portatiles"
+    ],
+    "semantic": [
+      "salas",
+      "prestamo",
+      "wifi"
+    ],
+    "hybrid": [
+      "salas",
+      "portatiles",
+      "horario"
+    ]
+  },
+  {
+    "question": "How much are colour copies?",
+    "language": "en",
+    "gold": "impresion",
+    "lexical": [
+      "impresion",
+      "carnet",
+      "wifi"
+    ],
+    "semantic": [
+      "impresion",
+      "wifi",
+      "prestamo"
+    ],
+    "hybrid": [
+      "impresion",
+      "wifi",
+      "carnet"
+    ]
+  }
+]

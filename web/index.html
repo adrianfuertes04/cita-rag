@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cita • Evidence library</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <strong
+          ><svg width="35" height="32" fill="#215240" viewBox="0 0 36 32">
+            <path
+              d="M2 3H7V29H2ZM10 3H15V29H10ZM18 3H23V29H18ZM24 6L29 5L35 28L30 29Z"
+            /></svg
+          >Cita</strong
+        >
+        <nav>
+          <button id="explore" class="on">Search</button
+          ><button id="eval">Benchmark</button>
+        </nav>
+        <a href="/docs">API docs &nbsp; ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <small>01 &nbsp; / &nbsp; RETRIEVAL STUDIO</small>
+        <h1>Find the passage.</h1>
+        <p>
+          Search across languages and trace each result to the original text.
+        </p>
+        <svg id="art" viewBox="0 0 430 170" aria-hidden="true"></svg>
+      </div>
+      <div id="studio">
+        <form id="search">
+          <div class="row">
+            <svg
+              width="25"
+              height="25"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+            >
+              <circle cx="10" cy="10" r="7" />
+              <path d="M15 15L22 22" /></svg
+            ><input
+              id="q"
+              aria-label="Search passages"
+              required
+              minlength="3"
+              maxlength="400"
+              value="Where can I return a book after hours?"
+            /><button class="primary" id="run">Search &nbsp; ↵</button>
+          </div>
+          <div class="row options">
+            <div class="modes" id="modes">
+              <button type="button" class="active" value="semantic">
+                Semantic</button
+              ><button type="button" value="lexical">Lexical</button
+              ><button type="button" value="hybrid">Hybrid</button>
+            </div>
+            <label
+              ><input type="checkbox" id="verify" /> Qwen3 cross-check</label
+            >
+          </div>
+        </form>
+        <div class="layout">
+          <div id="results" aria-live="polite">Loading index…</div>
+          <aside>
+            <section>
+              <small>COLLECTION</small>
+              <h2 id="collection">Campus library</h2>
+              <p id="count"></p>
+              <button id="upload">＋ &nbsp; Open text or Markdown</button
+              ><input
+                id="file"
+                type="file"
+                accept=".txt,.md,text/plain,text/markdown"
+                hidden
+              /><button id="reset" hidden>
+                ↶ &nbsp; Restore demo collection
+              </button>
+              <p class="note">
+                Up to 24,000 characters. Uploaded text is processed in memory on
+                this server.
+              </p>
+            </section>
+            <section id="examples"><small>TRY A QUESTION</small></section>
+            <section id="engine">
+              <small>RETRIEVAL METHOD</small>
+              <p id="method"></p>
+            </section>
+          </aside>
+        </div>
+      </div>
+      <div id="bench" hidden>
+        <div class="row">
+          <h2>Retrieval benchmark</h2>
+          <select id="lang" aria-label="Query language">
+            <option value="en">English queries</option>
+            <option value="es">Spanish queries</option>
+            <option value="scale">SciFact titles</option>
+          </select>
+        </div>
+        <p id="description">
+          Recall on answerable questions against Spanish sources. Bars show
+          first-place matches. Select a query to inspect its sources.
+        </p>
+        <div id="scores"></div>
+        <div id="cases"></div>
+      </div>
+      <footer>
+        Local inference &nbsp; · &nbsp; Multilingual E5 small &nbsp; / &nbsp;
+        Qwen3 1.7B &nbsp; / &nbsp; TF-IDF
+      </footer>
+    </main>
+    <div role="alert" id="err" hidden></div>
+  </body>
+</html>
