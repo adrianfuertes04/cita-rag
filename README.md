@@ -25,6 +25,8 @@ Open a UTF-8 text or Markdown document, or keep the 12 fictional library policie
 
 `POST /search` accepts a question, optional document, mode and verify flag. Each uploaded text is limited to 24,000 characters and re-indexed per request. Chunks target 600 characters with 90 characters of overlap. Offsets refer to the submitted string, with the end excluded. The tokenizer truncates at 512 tokens. Avoid confidential material and untrusted model instructions.
 
+`GET /catalog` returns the data behind the studio in one response: `semantic` says whether the E5 model files are present locally, `policies` holds the 12 fictional library policies, and `benchmark` and `scale` carry the recorded bilingual and SciFact results shown below. It is read-only and needs no request body.
+
 ## Retrieval experiments
 
 | Corpus | Metric | Lexical | Semantic | Hybrid |
